@@ -1,6 +1,7 @@
 # Port Authority Bus Terminal: Passenger Forecast to 2030
 
 **Group project, BANL 6430 Database Management, Fall 2026**
+
 **My role:** team lead and Q1, forecasting terminal passengers to 2030 (R + Power BI)
 
 ## The question
